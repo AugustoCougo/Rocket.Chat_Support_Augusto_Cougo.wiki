@@ -1,4 +1,4 @@
-Welcome to the Rocket.Chat_Support_Augusto_Cougo wiki:
+# Welcome to the Rocket.Chat_Support_Augusto_Cougo wiki:
 
 ## **Deploying my own Rocket.Chat server instance with Docker & Docker Compose:**
 
