@@ -8,7 +8,7 @@ Document accessed: https://docs.rocket.chat/quick-start/deploying-rocket.chat/ra
 
 https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
 	
-**2.** Run `curl -L https://get.docker.com/ | sh`
+**2.** Opened terminal at Windows Power Shell and ran `curl -L https://get.docker.com/ | sh`
 
 **3.** PS C:\Users\windows\documents> `cd C:\Users\windows\OneDrive\Documentos\Rocket.chat`
 
