@@ -18,7 +18,7 @@ https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
 	
 	Mode                 LastWriteTime         Length Name
 	----                 -------------         ------ ----
-	-a---l        14/08/2022     17:30           1876 compose.yml.
+	-a---l        14/08/2022     17:30           1876 compose.yml
 	
 	
 **5.** [+] Running 23/23ws\OneDrive\Documentos\Rocket.chat> `docker compose up -d`
