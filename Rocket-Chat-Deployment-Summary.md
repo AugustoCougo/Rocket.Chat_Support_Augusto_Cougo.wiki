@@ -4,7 +4,7 @@
 
 Document accessed: https://docs.rocket.chat/quick-start/deploying-rocket.chat/rapid-deployment-methods/docker-and-docker-compose
 
-**1.** Saved into files `Docker.Official.Image/compose.yml` 
+**1.** Saved into files `Docker.Official.Image/compose.yml`
 
 https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
 	
