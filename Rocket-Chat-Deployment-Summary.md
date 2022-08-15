@@ -85,9 +85,13 @@ https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
 **8.** Install a Docker Image for Rocket.Chat
 
 `docker run --name rocketchat -d -p 80:3000 \`
+
 `--network chatNetwork --env PORT=3000 \`
+
 `--env ROOT_URL=http://localhost:3000 \`
+
 `--env MONGO_URL=mongodb://mongo:27017/rocketchat \`
+
 `--env MONGO_OPLOG_URL=mongodb://mongo:27017/local rocket.chat:latest`
 
 > Response: d7a4b1bbcfefe04b6105ac4891543f552bee1801cf84c82d3664d3935e5e4319
