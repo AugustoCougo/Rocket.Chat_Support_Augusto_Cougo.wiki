@@ -1,6 +1,6 @@
 # Welcome to the Rocket.Chat_Support_Augusto_Cougo wiki:
 
-## **Deploying my own Rocket.Chat server instance with Docker & Docker Compose:**
+### **Deploying my own Rocket.Chat server instance with Docker & Docker Compose:**
 
 **1.** Saved into files `Docker.Official.Image/compose.yml` 
 
@@ -52,7 +52,7 @@ https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
 
 **6.** Search for `http://localhost:3000` and configure Rocket.chat account
 
-## **Deploying my own Rocket.Chat server instance with Google Compute Engine:**
+### **Deploying my own Rocket.Chat server instance with Google Compute Engine:**
 
 **1.** Created a Google Cloud Platform Account
 
