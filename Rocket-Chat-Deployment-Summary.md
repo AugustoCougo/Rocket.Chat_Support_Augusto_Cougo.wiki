@@ -2,6 +2,8 @@
 
 ### **Deploying my own Rocket.Chat server instance with Docker & Docker Compose:**
 
+Document accessed: https://docs.rocket.chat/quick-start/deploying-rocket.chat/rapid-deployment-methods/docker-and-docker-compose
+
 **1.** Saved into files `Docker.Official.Image/compose.yml` 
 
 https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
@@ -53,6 +55,8 @@ https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
 **6.** Search for `http://localhost:3000` and configure Rocket.chat account
 
 ### **Deploying my own Rocket.Chat server instance with Google Compute Engine:**
+
+Document accessed: https://docs.rocket.chat/quick-start/deploying-rocket.chat/cloud-deployments/google-compute-engine
 
 **1.** Created a Google Cloud Platform Account
 
