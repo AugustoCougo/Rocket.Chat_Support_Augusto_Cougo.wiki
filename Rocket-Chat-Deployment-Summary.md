@@ -52,7 +52,7 @@ https://github.com/RocketChat/Docker.Official.Image/blob/master/compose.yml
 	 - Container rocketchat-mongodb-1     Started                                                                      0.5s
      - Container rocketchat-rocketchat-1  Started                                                                      0.6s
 
-**6.** Search for `http://localhost:3000` and configure Rocket.chat account
+**6.** Search for `http://localhost:3000` and configured Rocket.chat account
 
 ### **Deploying my own Rocket.Chat server instance with Google Compute Engine:**
 
@@ -69,24 +69,24 @@ Document accessed: https://docs.rocket.chat/quick-start/deploying-rocket.chat/cl
 
 **3.** SSH to the Instance
 
-**4.** Run the following to install Docker
+**4.** Ran the following to install Docker
 `sudo wget -qO- https://get.docker.com/ | sh`
 
-**5.** Create a container network
+**5.** Created a container network
 `docker network create chatNetwork`
 
-**6.** Install a docker image for MongoDB
+**6.** Installed a docker image for MongoDB
 `sudo docker run --name mongo --network chatNetwork -d mongo \`
 
 > Response: bf47ec977aad7466b438239a6213b8224f7e5602281e2a28405bf54abdf70397
 
-**7.** Configure a MongoDB Replica set
+**7.** Configured a MongoDB Replica set
 
 `sudo docker exec -it mongo mongo`
 
 `rs.initiate({ _id: 'rs0', members: [ { _id: 0, host: 'localhost:27017' } ]})`
 
-**8.** Install a Docker Image for Rocket.Chat
+**8.** Installed a Docker Image for Rocket.Chat
 
 `docker run --name rocketchat -d -p 80:3000 \`
 
